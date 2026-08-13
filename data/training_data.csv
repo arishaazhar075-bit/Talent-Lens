@@ -1,0 +1,6 @@
+question,answer,relevance,technical_accuracy,completeness,clarity,evidence
+"What is React?","React is a JavaScript library used to build user interfaces.",10,10,8,10,5
+"Tell me about a project you worked on.","I built a complaint management system using React, PHP and MySQL.",9,9,7,9,9
+"What is Python?","I don't know.",2,0,1,8,0
+"Tell me about a difficult technical problem you solved.","During my project, I faced a CORS issue between React and PHP. I investigated the API request and fixed the backend configuration.",9,9,9,9,10
+"What is a database?","A database stores and organizes data so applications can retrieve and manage it.",10,9,9,10,5
